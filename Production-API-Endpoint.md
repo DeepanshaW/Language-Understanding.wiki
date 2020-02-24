@@ -1,0 +1,1 @@
+https://westus.api.cognitive.microsoft.com/luis/v2.0/apps/28aee1a0-58a7-4639-a43b-59d968e15b79?verbose=true&timezoneOffset=0&subscription-key=5ed200fb06df457283a030f1964790dc&q=book%20a%20flight%20from%20san%20francisco%20to%20london
